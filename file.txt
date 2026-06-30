@@ -1,0 +1,29 @@
+e-vote-india/
+├── package.json
+├── index.html
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.node.json
+├── postcss.config.js
+├── tailwind.config.js
+├── src/
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   ├── types/
+│   │   └── index.ts
+│   ├── utils/
+│   │   └── votingUtils.ts
+│   ├── context/
+│   │   ├── AuthContext.tsx
+│   │   └── LanguageContext.tsx
+│   ├── components/
+│   │   ├── ui/ (shadcn components - already installed)
+│   │   └── LanguageSelector.tsx
+│   └── pages/
+│       ├── LoginPage.tsx
+│       ├── OTPVerification.tsx
+│       ├── VoterDashboard.tsx
+│       ├── VotingPage.tsx
+│       ├── ConfirmationPage.tsx
+│       └── AdminDashboard.tsx
